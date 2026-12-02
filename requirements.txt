@@ -1,0 +1,11 @@
+
+numpy
+pandas
+scipy
+scikit-learn
+joblib
+streamlit
+matplotlib
+paho-mqtt
+streamlit-autorefresh
+python-dotenv

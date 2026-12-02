@@ -1,0 +1,16 @@
+# Credentials
+.env
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environment
+venv/
+.venv/
+
+# Generated MQTT data
+mqtt/latest_reading.json
+
+# Jupyter
+.ipynb_checkpoints/
